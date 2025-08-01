@@ -3,6 +3,7 @@ I teach CISP 1020 occasionally.  The course currently uses Java as the programmi
 Here are some code samples:
 
 ***
+
 // Here's some sample code
 import java.io.*;  // For File class and FileNotFoundException
 import java.util.Scanner;       // For the Scanner class
