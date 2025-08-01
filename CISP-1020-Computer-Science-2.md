@@ -5,9 +5,13 @@ Here are some code samples:
 ***
 
 // Here's some sample code
-import java.io.*;  // For File class and FileNotFoundException
-import java.util.Scanner;       // For the Scanner class
-import javax.swing.JOptionPane; // For the JOptionPane class
+
+// For File class and FileNotFoundException
+import java.io.*;
+// For the Scanner class
+import java.util.Scanner;
+// For the JOptionPane class   
+import javax.swing.JOptionPane; 
 
 /**
    This program demonstrates how a FileNotFoundException
