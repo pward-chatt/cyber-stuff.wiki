@@ -1,0 +1,1 @@
+© 2019–2050 by Patrick Ward   ◇   Hosted on GIThub
