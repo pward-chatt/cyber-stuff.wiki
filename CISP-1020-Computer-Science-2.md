@@ -7,10 +7,15 @@ Here are some code samples:
 // Here's some sample code
 
 // For File class and FileNotFoundException
+
 import java.io.*;
+
 // For the Scanner class
+
 import java.util.Scanner;
-// For the JOptionPane class   
+
+// For the JOptionPane class
+
 import javax.swing.JOptionPane; 
 
 /**
@@ -19,9 +24,13 @@ import javax.swing.JOptionPane;
 */
 
 public class OpenFile
+
 {
+
    public static void main(String[] args)
+
    {
+
       File file = null;         // For file input
       Scanner inputFile = null; // For file input
       String fileName = "";   // To hold a file name
