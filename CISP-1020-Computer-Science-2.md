@@ -3,9 +3,9 @@ I teach CISP 1020 occasionally.  The course currently uses Java as the programmi
 Here are some code samples:
 
 ***
-[OpenFile.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
-[ReadFirstLine.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
-[FileReadDemo.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
-[FileWriteDemo.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
+* [OpenFile.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
+* [ReadFirstLine.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
+* [FileReadDemo.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
+* [FileWriteDemo.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
 
 
