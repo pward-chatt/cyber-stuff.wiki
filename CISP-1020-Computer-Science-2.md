@@ -3,7 +3,7 @@ I teach CISP 1020 occasionally.  The course currently uses Java as the programmi
 Here are some code samples:
 
 ***
-``[OpenFile.java](/workspaces/cyber-stuff/OpenFile.java)
+``[OpenFile.java](https://literate-zebra-x5q57v496wxgh9v4w.github.dev/)
 // Here's some sample code
 
 // For File class and FileNotFoundException
