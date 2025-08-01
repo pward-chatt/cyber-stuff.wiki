@@ -1,0 +1,1 @@
+This course also does not use a textbook, so I will provide some information here regarding this course.
