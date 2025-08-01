@@ -1,7 +1,9 @@
 I teach CISP 1020 occasionally.  The course currently uses Java as the programming language, but, at some point, it is likely that this course or the subsequent data structures course might use both Java and C++.
 
 Here are some code samples:
-``
+
+***
+
 import java.io.*;  // For File class and FileNotFoundException
 import java.util.Scanner;       // For the Scanner class
 import javax.swing.JOptionPane; // For the JOptionPane class
