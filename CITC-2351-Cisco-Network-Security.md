@@ -1,0 +1,1 @@
+This course only uses resources from Net Academy.
